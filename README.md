@@ -15,11 +15,11 @@
 
 ## 🌟 Key Projects
 
-### 🔗[Creation of a synthetic dataset for French-NER in biomedical data](https://github.com/jlopetegui98/Creation-of-a-synthetic-dataset-for-French-NER-in-clinical-trial-texts). Dataset available in [HuggingFace](https://huggingface.co/datasets/JavierLopetegui/chia-ner-french)
-
 ### 🔗 [Composed Image Retrieval (CoIR) based on CoVR-BLIP-2 architecture](https://github.com/cuevascarlos/CoVR). Best checkpoint available in Hugging Face: [CoIR-BLIP-2](https://huggingface.co/JavierLopetegui/CoIR-CoVR-BLIP-2)
 
 ### 🔗 [Pruning of Experts (PoE)](https://github.com/jlopetegui98/PruningOfExperts)
+
+### 🔗[Creation of a synthetic dataset for French-NER in biomedical data](https://github.com/jlopetegui98/Creation-of-a-synthetic-dataset-for-French-NER-in-clinical-trial-texts). Dataset available in [HuggingFace](https://huggingface.co/datasets/JavierLopetegui/chia-ner-french)
 
 ### 🔗 [Exploring generative approaches for NER in biomedical data](https://github.com/jlopetegui98/NER-ClinicalTrials-Eligibility-Criteria)
 
